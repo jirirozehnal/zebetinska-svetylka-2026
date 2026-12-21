@@ -1,6 +1,6 @@
 # Žebětínská světýlka 2026 – galerie
 
-Statická webová galerie (koláž + prezentace) z akcí 4., 10., 19. a 20. 12. 2026, publikovaná přes GitHub Pages.
+Statická webová galerie (koláž + prezentace) z akce 1.–20. 12. 2026 (fotky ze 4., 10., 19. a 20. 12.), publikovaná přes GitHub Pages.
 
 ## Ovládání
 - Kliknutím na fotku se zvětší; tlačítko **▶ Prezentace** (nebo mezerník) spustí prezentaci od této fotky, 4 s na fotku, s prolínáním.
