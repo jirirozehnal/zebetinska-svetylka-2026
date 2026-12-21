@@ -21,8 +21,8 @@ WARM_RATIO = 1.8      # fotky s poměrem červená/modrá nad touto mezí jsou �
 WARM_MODE = "mild"    # "mild" = jemně zmírnit, "bw" = černobíle, "none" = beze změny
 WARM_DATES = ("2026:12:04",)   # korekce žluté jen u fotek z těchto dnů
 BW = set()            # čísla fotek, které mají být černobílé vždy
-# celkový styl galerie: "puvodni" (úpravy výše), "tepla" (vše sjednotit do teplých tónů), "cb" (vše černobíle)
-STYLE = os.environ.get("STYLE", "puvodni")
+# celkový styl galerie (výchozí "tepla"): "puvodni" (jen úpravy výše), "tepla" (vše sjednotit do teplých tónů), "cb" (vše černobíle)
+STYLE = os.environ.get("STYLE", "tepla")
 FULL, MEDIUM, THUMB = 2000, 1280, 800
 
 def box(w, h, spec):
