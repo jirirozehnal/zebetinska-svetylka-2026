@@ -28,3 +28,7 @@ a upravit rozměry v `photos.js`.
 
 ## Lokální náhled
 Stačí otevřít `index.html` v prohlížeči.
+
+## Varianty barev (na zkoušku)
+- `tepla/` – všechny fotky sjednocené do teplých tónů (`STYLE=tepla python3 tools/process.py ...`)
+- `cb/` – všechny fotky černobíle (`STYLE=cb python3 tools/process.py ...`)
